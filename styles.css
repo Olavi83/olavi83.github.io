@@ -230,11 +230,34 @@ h1 {
   transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
 }
 
+.button_secondary {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 18px;
+  border: 1px solid #1478b7;
+  background: #1478b7;
+  color: #10151a;
+  font-size: 8px;
+  line-height: 1.7;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
 .button:hover,
 .button:focus-visible {
   transform: translateY(-2px);
   background: transparent;
   color: #78f0c2;
+}
+
+.button_secondary:hover,
+.button_secondary:focus-visible {
+  transform: translateY(-2px);
+  background: transparent;
+  color: #1478b7;
 }
 
 .button::after {
